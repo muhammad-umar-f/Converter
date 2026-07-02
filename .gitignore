@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+backend/temp/
+backend/uploads/
+backend/*.zip
+backend/*.pdf
+backend/*.png
+backend/*.jpg
+backend/*.jpeg
+backend/*.webp
+
+# Node
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
